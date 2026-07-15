@@ -1,0 +1,17 @@
+# Environment files
+.env
+.env.*
+backend/.env
+frontend/.env
+
+# Dependencies
+node_modules/
+venv/
+.envrc
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
